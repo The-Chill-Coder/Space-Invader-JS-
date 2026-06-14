@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Space Invader Game</title>
+  <link rel="icon" href="ufo.png" />
+  <style>
+    canvas {
+      display: block;
+      margin: 0 auto;
+      background: url('bg1.jpg') no-repeat;
+      background-size: cover;
+    }
+    body {
+      background-color: #0d2138;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+  <audio id="bgMusic" src="bg.wav" loop autoplay></audio>
+  <audio id="shootSound" src="laser.wav"></audio>
+  <audio id="popSound" src="explosion.wav"></audio>
+
+  <script src="VG.js"></script>
+</body>
+</html>
